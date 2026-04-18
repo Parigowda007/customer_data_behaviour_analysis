@@ -58,38 +58,6 @@ Built interactive Power BI dashboard with KPIs and filters
 
 
 
-🧩 Project Architecture
-            ┌────────────────────┐
-            │   Raw Dataset      │
-            └─────────┬──────────┘
-                      │
-                      ▼
-            ┌────────────────────┐
-            │   Python (EDA &    │
-            │   Data Cleaning)   │
-            └─────────┬──────────┘
-                      │
-                      ▼
-            ┌────────────────────┐
-            │   MySQL Database   │
-            │   (SQL Queries)    │
-            └─────────┬──────────┘
-                      │
-                      ▼
-            ┌────────────────────┐
-            │   Power BI         │
-            │   Dashboard        │
-            └─────────┬──────────┘
-                      │
-                      ▼
-            ┌────────────────────┐
-            │   Insights &       │
-            │   Business Report  │
-            └────────────────────┘
-📊 Dashboard
-
-
-
 Key Highlights:
 
 3.9K Customers
@@ -113,7 +81,7 @@ Observed impact of subscriptions on engagement
 
 ▶️ How to Run
 
-git clone https://github.com/parigowda007/customer-behavior-analysis.git
+git clone https://github.com/Parigowda007/customer-behavior-analysis.git
 cd customer-behavior-analysis
 pip install pandas numpy matplotlib seaborn
 Run the Jupyter Notebook
